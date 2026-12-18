@@ -1,0 +1,6 @@
+{
+  "name": "CampusResume - Student & Fresher Resume Builder",
+  "description": "A simple and user-friendly resume builder for college students and freshers to create, preview, edit, and download professional PDF resumes instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
